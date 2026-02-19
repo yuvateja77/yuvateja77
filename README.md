@@ -1,3 +1,6 @@
+Hi 👋, I'm Yuva Teja Reddy Jonnala
+A passionate Full Stack Developer and AI Engineer with a focus on building multi-agent systems and cloud-native solutions. Skilled in Python, JavaScript, React, and AWS, I thrive in creating scalable, robust web applications and LLM-powered AI tools. As an adaptable problem-solver, I enjoy transforming noisy logs into actionable insights and collaborating in dynamic teams to deliver innovative, high-impact solutions. Let’s collaborate on projects that push the boundaries of AI and cloud technology!
+
 # 💫 About Me:
 🔭 I’m currently working on Building multi‑agent AI systems for automated root‑cause analysis on cloud‑native infrastructures.<br><br>🌱 I’m currently learning LangGraph, advanced RAG patterns, and production‑grade Kubernetes for AI workloads.<br><br>💬 Ask me about LLM‑powered RAG chatbots, React + Python backends on AWS, and turning noisy logs into clear remediation insights.<br><br>📫 How to reach me jonnalayuvateja@gmail.com<br><br>📄 Know about my experiences  [Resume](https://drive.google.com/file/d/146wr-WmkYZ0twwr8JhQvL0Db7KNNdO4q/view?usp=drive_link)
 
